@@ -38,7 +38,13 @@ When editing a Vue component:
 
 ## Vue file organization
 
-Prioritize compliance with existing project agreements.
+Follow the project's existing conventions. When the project has no specific convention, place each component in its own `.vue` file.
+
+- Keep a child with an independent responsibility in a nearby `.vue` file, even when only its parent uses it.
+- Keep simple markup directly in the parent template.
+
+See the [Vue style guide on component files](https://vuejs.org/style-guide/rules-strongly-recommended.html#component-files).
+
 Common output may include:
 
 - `ComponentName.vue`

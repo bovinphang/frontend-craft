@@ -54,7 +54,14 @@ When editing a React component:
 
 ## React file organization
 
-Priority is given to following existing agreements in the warehouse.
+Follow the repository's existing conventions. When the repository has no specific convention, use these defaults:
+
+- Keep one primary component per `.tsx` file. Give components their own files when they have an independent responsibility or other modules import them separately.
+- A small private child used only by its parent can stay in the same file. Compound components designed to be used together, such as `Dialog` and `DialogTrigger`, can share a file.
+- Define components at module scope. Defining a child inside its parent component function creates a new component type on each render and can reset the child's state.
+
+See [React's guide to importing and exporting components](https://react.dev/learn/importing-and-exporting-components) and [React's guide to preserving state](https://react.dev/learn/preserving-and-resetting-state#different-components-at-the-same-position-reset-state).
+
 Common output may include:
 
 - `Component.tsx`

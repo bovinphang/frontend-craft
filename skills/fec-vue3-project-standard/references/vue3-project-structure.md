@@ -121,6 +121,7 @@ src/
 - Reusable logic is first extracted to composables
 - Keep the template readable and avoid too deep nesting of conditions
 - Prefer using computed properties instead of repeatedly maintaining state
+- **Component files** follow the project's conventions. By default, use one `.vue` file per component. Give a child with an independent responsibility a nearby file, even if only its parent uses it. Keep simple markup in the parent template.
 - Avoid building large single components; **single file size** see `templates/shared/rules/fec-vue.md` "**component file size**" (approximately 300 lines or less, more than 500 lines or too complex to separate sub-components and Composables)
 - Prioritize the use of strongly typed props, emits and exposed methods
 - Follow the file and directory naming conventions of the warehouse

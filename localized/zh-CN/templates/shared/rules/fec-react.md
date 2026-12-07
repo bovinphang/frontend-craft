@@ -54,7 +54,14 @@
 
 ## React 文件组织
 
-优先遵循仓库已有约定。
+优先遵循仓库已有约定。仓库没有明确约定时，采用以下默认做法。
+
+- 每个 `.tsx` 文件放一个主组件。有独立职责或会被其他模块单独引用的组件应拆成独立文件。
+- 短小且只服务于父组件的私有子组件可以同文件。`Dialog` 和 `DialogTrigger` 等成组使用的复合组件也可以同文件。
+- 在模块顶层定义组件。在父组件函数体内定义子组件会在每次渲染时创建新的组件类型，可能导致子组件状态重置。
+
+参见 [React 组件导入与导出指南](https://react.dev/learn/importing-and-exporting-components)和 [React 状态保留指南](https://react.dev/learn/preserving-and-resetting-state#different-components-at-the-same-position-reset-state)。
+
 常见输出可能包括：
 
 - `Component.tsx`

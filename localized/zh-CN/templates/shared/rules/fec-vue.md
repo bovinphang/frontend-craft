@@ -38,7 +38,13 @@
 
 ## Vue 文件组织
 
-优先遵循项目已有约定。
+优先遵循项目已有约定。项目没有明确约定时，默认每个组件一个 `.vue` 文件。
+
+- 承担独立职责的子组件放在相邻的 `.vue` 文件中，即使只有父组件使用。
+- 简单标记可以直接留在父组件模板中。
+
+参见 [Vue 官方组件文件风格指南](https://vuejs.org/style-guide/rules-strongly-recommended.html#component-files)。
+
 常见输出可能包括：
 
 - `ComponentName.vue`

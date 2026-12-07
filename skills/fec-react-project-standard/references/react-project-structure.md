@@ -155,6 +155,7 @@ Suitable for:
 ## Component design specifications
 
 - Use **Functional Components**, Hooks and TypeScript; **Do not** add new class components (Error Boundary uses libraries such as `react-error-boundary`, see below)
+- **Component files** follow the repository's conventions. By default, use one primary component per `.tsx` file and split components with independent responsibilities or separate consumers. Small private children and compound components designed to be used together can share a file. Define components at module scope.
 - **Single file size** and splitting principles can be found in `templates/shared/rules/fec-react.md` "**Component file size**" (approximately 300 lines is preferred, if it exceeds 500 lines or is too complex, sub-components, Hooks, utils, and types will be split)
 - Keep components with single responsibilities and composable
 - Extract reusable logic into hooks
